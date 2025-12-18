@@ -1,4 +1,6 @@
 __pycache__/
-outputs/
 *.pyc
+*.pt
+models/
+outputs/
 .env
